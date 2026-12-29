@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "description": "TapeLabelMaker presets — 可手动编辑；color 为 [R,G,B]；长度单位为 mm。",
+  "updated_at": "2026-12-21T02:49:21+08:00",
+  "text_presets": [
+    {
+      "id": "text-ef60-type1",
+      "name": "EF60 · 一类带（模板默认）",
+      "font_right": 4.0,
+      "type1": "TYPE Ⅰ(NORMAL) POSITION",
+      "type2": "NORMAL BIAS 120μs EQ",
+      "model": "EF60"
+    },
+    {
+      "id": "text-ef90-type1",
+      "name": "EF90 · 一类带",
+      "font_right": 4.0,
+      "type1": "TYPE Ⅰ(NORMAL) POSITION",
+      "type2": "NORMAL BIAS 120μs EQ",
+      "model": "EF90"
+    },
+    {
+      "id": "text-sa90-type2",
+      "name": "SA90 · 二类带（High / 70μs）",
+      "font_right": 4.0,
+      "type1": "TYPE Ⅱ (HIGH) POSITION",
+      "type2": "HIGH BIAS 70μs EQ",
+      "model": "SA90"
+    },
+    {
+      "id": "text-ma90-type4",
+      "name": "MA90 · 四类带（Metal / 70μs）",
+      "font_right": 4.0,
+      "type1": "TYPE Ⅳ (METAL) POSITION",
+      "type2": "METAL BIAS 70μs EQ",
+      "model": "MA90"
+    }
+  ],
+  "cut_presets": [
+    {
+      "id": "cut-ef60-template",
+      "name": "EF60 模板默认（黑色细虚线）",
+      "cut_enabled": true,
+      "cut_dash_mm": 0.31,
+      "cut_gap_mm": 0.1,
+      "cut_width_mm": 0.17,
+      "cut_color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "cut-fine-light",
+      "name": "细密点线 · 浅色底",
+      "cut_enabled": true,
+      "cut_dash_mm": 0.2,
+      "cut_gap_mm": 0.08,
+      "cut_width_mm": 0.12,
+      "cut_color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "cut-white-dark",
+      "name": "白色虚线 · 深色背景",
+      "cut_enabled": true,
+      "cut_dash_mm": 0.45,
+      "cut_gap_mm": 0.2,
+      "cut_width_mm": 0.2,
+      "cut_color": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "cut-coarse",
+      "name": "粗长虚线 · 黑色",
+      "cut_enabled": true,
+      "cut_dash_mm": 0.7,
+      "cut_gap_mm": 0.28,
+      "cut_width_mm": 0.26,
+      "cut_color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "cut-off",
+      "name": "不显示切割线（净图）",
+      "cut_enabled": false,
+      "cut_dash_mm": 0.31,
+      "cut_gap_mm": 0.1,
+      "cut_width_mm": 0.17,
+      "cut_color": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
