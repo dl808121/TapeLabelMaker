@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 DGAS
+# SPDX-License-Identifier: GPL-3.0-only
 """Editable presets for bottom-right text and dashed cut lines.
 
 Data lives in `<source-or-exe folder>/presets/presets.json`, so a preset is

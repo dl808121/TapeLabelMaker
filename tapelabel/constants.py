@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 DGAS
+# SPDX-License-Identifier: GPL-3.0-only
 """模板规格与产品常量。
 
 几何数据来自 EF60 标签模板（PSDT 源文件，600 PPI）：

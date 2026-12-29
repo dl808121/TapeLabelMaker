@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 DGAS
+# SPDX-License-Identifier: GPL-3.0-only
 """Pure text layout / fitting / validation shared by preview, export and tests.
 
 Nothing in this module touches Tk.  Given a :class:`LabelState` it produces a

@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 DGAS
+# SPDX-License-Identifier: GPL-3.0-only
 """Headless-but-real Tk tests for the V26 interaction fixes."""
 import unittest
 import tkinter as tk

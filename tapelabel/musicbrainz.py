@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 DGAS
+# SPDX-License-Identifier: GPL-3.0-only
 """MusicBrainz / Cover Art Archive client.
 
 Thread-safe pure functions: the Tk UI runs these in worker threads and only

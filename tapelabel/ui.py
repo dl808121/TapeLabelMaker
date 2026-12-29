@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 DGAS
+# SPDX-License-Identifier: GPL-3.0-only
 """Tkinter UI for Tape Label Maker 2.0.
 
 The interface is deliberately built around four first-class flows:

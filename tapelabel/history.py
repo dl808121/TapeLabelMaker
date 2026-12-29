@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 DGAS
+# SPDX-License-Identifier: GPL-3.0-only
 """Linear undo/redo timeline.
 
 The UI commits a snapshot after a short idle period (or explicitly before a

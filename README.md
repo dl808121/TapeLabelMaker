@@ -88,3 +88,9 @@ python -m unittest discover -s tests -t .
 ## 许可证
 
 [GPL-3.0](LICENSE)（GNU General Public License v3.0）
+
+## 官方仓库与贡献
+
+官方仓库地址将在推送后补充。
+
+欢迎参与贡献，请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)；安全漏洞请按 [SECURITY.md](SECURITY.md) 私下报告。
