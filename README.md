@@ -91,6 +91,6 @@ python -m unittest discover -s tests -t .
 
 ## 官方仓库与贡献
 
-官方仓库地址将在推送后补充。
+官方仓库地址：[https://github.com/dl808121/TapeLabelMaker](https://github.com/dl808121/TapeLabelMaker)
 
 欢迎参与贡献，请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)；安全漏洞请按 [SECURITY.md](SECURITY.md) 私下报告。
